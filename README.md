@@ -36,6 +36,6 @@ Run the test script to verify all expected outputs:
 
 ## Files
 - `CSV-DataProcessor.ps1` - Main PowerShell script
-- `sample[1-8].txt` - Text file with numeric values (CSV)
+- `sample*.txt` - Text file with numeric values (CSV)
 - `Test-CSVProcessor.ps1` - Test script to verify all expected outputs
 - `README.md` - This documentation file
