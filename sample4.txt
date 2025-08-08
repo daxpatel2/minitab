@@ -1,0 +1,1 @@
+"42, 'hello', 3.14, 'world', 1e6, 'test', 0, 'zero', 999, 'final'"

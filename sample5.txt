@@ -1,0 +1,2 @@
+"'', 'space ', 'tab	', 'newline
+', 123, 'quoted\"string', 456"
