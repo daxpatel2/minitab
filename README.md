@@ -31,7 +31,7 @@ This PowerShell script reads comma-separated values from a file and sorts them b
 ### Testing
 Run the test script to verify all expected outputs:
 ```powershell
-.\Test-CSVProcessor.ps1
+pwsh Test-CSVProcessor.ps1
 ```
 
 ## Files
